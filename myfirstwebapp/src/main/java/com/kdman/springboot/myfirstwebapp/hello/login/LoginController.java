@@ -37,6 +37,7 @@ public class LoginController {
             model.put("password", password);
             return "welcome"; // 유효한 계정일 떄 welcome.jsp 로 연결
         }
+        model.put("errorMessage", "Invalid Credentials!");
         return "login"; //  유효하지 않은 계쩡일 떄, login.jsp 로 연결
     }
 
